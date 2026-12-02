@@ -66,3 +66,4 @@ This log is automatically updated daily by GitHub Actions with design insights, 
 [2026-11-29 03:12:01 IST] tip: Design systems around idempotency to handle network retries safely
 [2026-11-30 03:11:39 IST] docs(microservices): document api gateway and circuit breaker patterns
 [2026-12-01 10:08:47 IST] tip: CAP theorem - balance consistency and availability under network partition
+[2026-12-02 17:54:40 IST] docs(microservices): document api gateway and circuit breaker patterns
