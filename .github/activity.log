@@ -70,3 +70,4 @@ This log is automatically updated daily by GitHub Actions with design insights, 
 [2026-12-03 21:59:47 IST] chore(log): record daily system design learning milestone
 [2026-12-05 03:28:06 IST] tip: Prefer composition over inheritance for decoupled architecture
 [2026-12-06 03:22:10 IST] docs(db): summarize indexing, sharding, and partitioning strategies
+[2026-12-07 03:18:03 IST] docs(microservices): document api gateway and circuit breaker patterns
