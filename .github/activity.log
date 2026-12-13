@@ -76,3 +76,4 @@ This log is automatically updated daily by GitHub Actions with design insights, 
 [2026-12-10 10:30:05 IST] docs(db): summarize indexing, sharding, and partitioning strategies
 [2026-12-11 12:35:38 IST] docs(reliability): review SLOs, SLAs, and error budget definitions
 [2026-12-12 12:32:00 IST] tip: 'Make it work, make it right, make it fast' - Kent Beck
+[2026-12-13 11:05:31 IST] tip: Rate limiting algorithms: Token Bucket, Leaky Bucket, and Sliding Window
