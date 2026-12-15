@@ -78,3 +78,4 @@ This log is automatically updated daily by GitHub Actions with design insights, 
 [2026-12-12 12:32:00 IST] tip: 'Make it work, make it right, make it fast' - Kent Beck
 [2026-12-13 11:05:31 IST] tip: Rate limiting algorithms: Token Bucket, Leaky Bucket, and Sliding Window
 [2026-12-14 10:29:33 IST] refactor: optimize data flow and system component documentation
+[2026-12-15 16:52:26 IST] docs(scalability): outline horizontal vs vertical scaling trade-offs
