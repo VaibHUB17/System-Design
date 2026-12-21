@@ -85,3 +85,4 @@ This log is automatically updated daily by GitHub Actions with design insights, 
 [2026-12-19 00:20:32 IST] tip: 'Premature optimization is the root of all evil' - Donald Knuth
 [2026-12-19 23:50:23 IST] docs(storage): compare row-oriented vs columnar storage architectures
 [2026-12-20 23:48:14 IST] tip: Consistent Hashing minimizes key remapping during server scaling
+[2026-12-22 03:31:48 IST] tip: Rate limiting algorithms: Token Bucket, Leaky Bucket, and Sliding Window
